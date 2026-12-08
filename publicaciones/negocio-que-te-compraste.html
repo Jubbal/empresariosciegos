@@ -198,17 +198,50 @@ color:var(--p);
 font-weight:700;
 }
 
-.article-nav{
-margin-top:65px;
-padding-top:25px;
+/* Compartir y volver */
+
+.share-section{
+width:min(1080px,calc(100% - 42px));
+margin:0 auto;
+padding:42px 0 72px;
 border-top:1px solid #c9c0b3;
 }
 
-.article-nav a{
-color:var(--t);
-font-size:.9rem;
-font-weight:700;
+.share-buttons{
+display:flex;
+flex-wrap:wrap;
+gap:18px;
+}
+
+.share-button{
+min-height:79px;
+padding:18px 27px;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+border:1px solid var(--p);
+color:var(--p);
+background:transparent;
 text-decoration:none;
+font-size:1rem;
+font-weight:700;
+transition:background .2s,color .2s;
+}
+
+.share-button:hover{
+background:var(--p);
+color:var(--i);
+}
+
+.share-button.whatsapp{
+background:var(--t);
+border-color:var(--t);
+color:white;
+}
+
+.share-button.whatsapp:hover{
+background:#843d30;
+border-color:#843d30;
 }
 
 footer{
@@ -228,6 +261,16 @@ main{padding:38px 0 60px}
 .article-body h2{font-size:1.4rem}
 .cta{padding:23px}
 .top{flex-wrap:wrap}
+
+.share-buttons{
+flex-direction:column;
+gap:12px;
+}
+
+.share-button{
+width:100%;
+min-height:62px;
+}
 }
 </style>
 </head>
@@ -278,9 +321,7 @@ Abren temprano, reciben proveedores, atienden clientes, controlan la caja, resue
 Si falta un empleado, lo reemplazan. Si un cliente reclama, intervienen. Si hay que comprar, deciden. Si algo sale mal, aparece el dueño.
 </p>
 
-<p>
-Todo pasa por él.
-</p>
+<p>Todo pasa por él.</p>
 
 <p>
 Y lo más curioso es que muchos llaman a eso compromiso.
@@ -300,9 +341,7 @@ El problema no empieza cuando el negocio vende poco. A veces empieza cuando vend
 El local tiene movimiento. Entran clientes. Suena el teléfono. Se entregan pedidos. Hay actividad.
 </p>
 
-<p>
-Desde afuera parece que el negocio funciona.
-</p>
+<p>Desde afuera parece que el negocio funciona.</p>
 
 <p>
 Pero cuando uno observa con un poco más de atención descubre otra cosa: el movimiento no necesariamente produce resultados.
@@ -320,17 +359,13 @@ Pasa horas resolviendo situaciones que se repiten, pero nunca encuentra tiempo p
 No sabe cuánto gana realmente cada producto. No tiene claro qué clientes compran con frecuencia. No mide cuánto pierde por errores, demoras o falta de seguimiento. Tampoco puede explicar con precisión cuánto dinero necesita para sostener el funcionamiento mensual.
 </p>
 
-<p>
-Sin embargo, conoce cada rincón del negocio.
-</p>
+<p>Sin embargo, conoce cada rincón del negocio.</p>
 
 <p>
 Sabe dónde está cada caja, quién llegó tarde, qué proveedor debe llamar y qué cliente todavía no pagó.
 </p>
 
-<p>
-Tiene toda la información en la cabeza.
-</p>
+<p>Tiene toda la información en la cabeza.</p>
 
 <p>
 Y eso, que considera una ventaja, es precisamente una de sus mayores debilidades.
@@ -342,9 +377,7 @@ Y eso, que considera una ventaja, es precisamente una de sus mayores debilidades
 Cuando una empresa depende de la memoria, la voluntad y la presencia de una persona, no tiene un sistema de funcionamiento. Tiene una persona sosteniendo una estructura precaria.
 </p>
 
-<p>
-El dueño suele justificarlo con una frase conocida:
-</p>
+<p>El dueño suele justificarlo con una frase conocida:</p>
 
 <p><strong>«Es que si no estoy yo, las cosas no se hacen».</strong></p>
 
@@ -360,17 +393,13 @@ Entonces contrata a alguien, pero no delega. Incorpora un empleado, pero sigue t
 El empleado aprende rápidamente cuál es la regla real: no hace falta pensar demasiado. Hay que esperar que el dueño indique qué hacer.
 </p>
 
-<p>
-Así se construye una dependencia de dos lados.
-</p>
+<p>Así se construye una dependencia de dos lados.</p>
 
 <p>
 El empleado no desarrolla autonomía porque el dueño no la permite. Y el dueño no consigue liberarse porque nadie desarrolla autonomía.
 </p>
 
-<p>
-Después se queja de que no encuentra personal comprometido.
-</p>
+<p>Después se queja de que no encuentra personal comprometido.</p>
 
 <h2>El dueño convertido en bombero</h2>
 
@@ -386,17 +415,13 @@ Cada jornada comienza con una lista de pendientes y termina con una lista todav�
 El dueño salta de un problema a otro. Atiende una urgencia, interrumpe una tarea, responde un mensaje, revisa una compra y vuelve a empezar.
 </p>
 
-<p>
-No hay planificación. Hay reacción.
-</p>
+<p>No hay planificación. Hay reacción.</p>
 
 <p>
 Cuando aparece una dificultad, se resuelve como se puede. Cuando vuelve a aparecer, se vuelve a resolver. Nadie registra el origen, nadie modifica el procedimiento y nadie verifica si la solución funcionó.
 </p>
 
-<p>
-La empresa aprende a convivir con sus propios errores.
-</p>
+<p>La empresa aprende a convivir con sus propios errores.</p>
 
 <p>
 Y el dueño termina orgulloso de su capacidad para resolverlos.
@@ -414,9 +439,7 @@ El negocio puede incluso crecer en ventas. Pero ese crecimiento agrega trabajo, 
 Más clientes significan más consultas. Más operaciones significan más controles. Más empleados significan más decisiones.
 </p>
 
-<p>
-El negocio crece, pero la dependencia también.
-</p>
+<p>El negocio crece, pero la dependencia también.</p>
 
 <h2>Ordenar antes de crecer</h2>
 
@@ -424,9 +447,7 @@ El negocio crece, pero la dependencia también.
 En algún momento, el dueño empieza a pensar que necesita ampliar el local, incorporar otro empleado, comprar una máquina o abrir una segunda sucursal.
 </p>
 
-<p>
-Busca una solución afuera para un problema que está adentro.
-</p>
+<p>Busca una solución afuera para un problema que está adentro.</p>
 
 <p>
 La inversión promete movimiento. La expansión promete prestigio. Una nueva sucursal parece demostrar que el negocio está progresando.
@@ -436,21 +457,15 @@ La inversión promete movimiento. La expansión promete prestigio. Una nueva suc
 Pero si la primera unidad todavía depende de la presencia permanente del dueño, abrir otra no multiplica una empresa organizada.
 </p>
 
-<p>
-Multiplica el desorden.
-</p>
+<p><strong>Multiplica el desorden.</strong></p>
 
 <p>
 La misma falta de controles, la misma ausencia de procedimientos y la misma concentración de decisiones se trasladan a una estructura más grande.
 </p>
 
-<p>
-Y ahora el dueño tiene dos lugares que necesitan su presencia.
-</p>
+<p>Y ahora el dueño tiene dos lugares que necesitan su presencia.</p>
 
-<p>
-La expansión se convierte en una nueva forma de dependencia.
-</p>
+<p>La expansión se convierte en una nueva forma de dependencia.</p>
 
 <h2>Dejar de ser el que hace todo</h2>
 
@@ -462,25 +477,17 @@ Una empresa empieza a adquirir verdadera autonomía cuando las tareas dejan de d
 Eso exige algo que muchos empresarios postergan: definir responsabilidades, establecer procedimientos, registrar información, controlar resultados y aceptar que otras personas pueden ejecutar tareas sin reproducir exactamente la manera en que las haría el dueño.
 </p>
 
-<p>
-No significa desaparecer ni abandonar el negocio.
-</p>
+<p>No significa desaparecer ni abandonar el negocio.</p>
 
-<p>
-Significa dejar de ser el mecanismo que mantiene todo en movimiento.
-</p>
+<p>Significa dejar de ser el mecanismo que mantiene todo en movimiento.</p>
 
 <p>
 El dueño necesita pasar de resolver cada operación a dirigir el funcionamiento general. De perseguir pendientes a controlar compromisos. De recordar todo a disponer de información. De intervenir en cada problema a construir una estructura que pueda resolverlos.
 </p>
 
-<p>
-Pero ese cambio tiene un costo que no siempre está dispuesto a pagar.
-</p>
+<p>Pero ese cambio tiene un costo que no siempre está dispuesto a pagar.</p>
 
-<p>
-Tiene que renunciar a una parte del protagonismo.
-</p>
+<p>Tiene que renunciar a una parte del protagonismo.</p>
 
 <p>
 Porque hay empresarios que no solamente necesitan controlar su negocio: necesitan sentirse necesarios para él.
@@ -514,9 +521,7 @@ Esa mirada permite distinguir entre los problemas visibles y las causas que los 
 
 <div class="closing">
 
-<p>
-Y así termina la jornada.
-</p>
+<p>Y así termina la jornada.</p>
 
 <p>
 El dueño baja la persiana, apaga las luces y se lleva las llaves en el bolsillo.
@@ -526,13 +531,9 @@ El dueño baja la persiana, apaga las luces y se lleva las llaves en el bolsillo
 Mañana volverá a abrir. Los empleados lo estarán esperando. Los clientes también. Los problemas habrán pasado la noche sin resolver.
 </p>
 
-<p>
-La empresa tiene nombre, local, mercadería y movimiento.
-</p>
+<p>La empresa tiene nombre, local, mercadería y movimiento.</p>
 
-<p>
-Tiene incluso un dueño.
-</p>
+<p>Tiene incluso un dueño.</p>
 
 <p>
 Lo que todavía no tiene es alguien que pueda irse sin que todo se detenga.
@@ -549,13 +550,36 @@ Construiste una jaula cuyo dueño tiene la llave, pero nunca puede salir.
 </div>
 
 </article>
-
-<div class="article-nav">
-<a href="index.html">← Volver a todas las lecturas</a>
-</div>
-
 </div>
 </main>
+
+<section class="share-section">
+<div class="share-buttons">
+
+<a
+class="share-button whatsapp"
+href="https://wa.me/?text=El%20negocio%20que%20te%20compraste%20tambi%C3%A9n%20tiene%20jefe%3A%20vos%20https%3A%2F%2Fjubal.com.ar%2Fpublicaciones%2Fnegocio-que-te-compraste.html"
+target="_blank"
+rel="noopener noreferrer">
+Compartir por WhatsApp ↗
+</a>
+
+<a
+class="share-button"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjubal.com.ar%2Fpublicaciones%2Fnegocio-que-te-compraste.html"
+target="_blank"
+rel="noopener noreferrer">
+Compartir en Facebook ↗
+</a>
+
+<a
+class="share-button"
+href="../index.html">
+Volver a Empresarios Ciegos
+</a>
+
+</div>
+</section>
 
 <footer>
 <div class="wrap">
